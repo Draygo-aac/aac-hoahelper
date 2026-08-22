@@ -1,6 +1,6 @@
 name: hoahelper
-description: Tracks staff while doing hoa
-author: Delarme
+description: Tracks staff while doing hoa, with a movable, resizable icon
+author: Delarme, Dehling
 repo: Draygo-aac/aac-hoahelper
 branch: main
 tags: ['PvE', 'Utility']
