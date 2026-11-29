@@ -8,7 +8,7 @@ local hoa_addon = {
   name = "HoA Helper",
   author = "Delarme",
   desc = "Staff Tracker",
-  version = "0.3"
+  version = "0.3.1"
 }
 
 ICON_SIZE = {
@@ -136,7 +136,7 @@ local function OnEvent(this, event, ...)
   end 
 end
 
-local FILE = "hoahelper\\data\\_global.lua"
+local FILE = "hoahelper\\.data\\_global.lua"
 
 local function LoadDefaults()
   local settingsdata = {}
